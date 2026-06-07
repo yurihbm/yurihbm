@@ -21,7 +21,7 @@
 
 I'm a developer with a strong focus on **TypeScript**, crafting modern applications on both the front-end and back-end. I have a technical and analytical mindset, and I'm always eager to tackle challenging problems that drive me to learn and grow. My core philosophy is to write clean, well-tested, and high-performance code that solves real-world problems and delivers tangible value.
 
-Currently, I'm a **Front-end Developer** at **[Sensix](https://sensix.ag/)**, where I'm helping to build an innovative platform for agronomic data management. My work involves transforming complex data into powerful insights for the agribusiness sector.
+Currently, I'm a **Front-end Software Engineer** at **[TRACTIAN](https://tractian.com/)**, where I'm helping to build an innovative platform for predictive industrial maintaince. My work involves transforming complex data into powerful insights for the industrial sector.
 
 - 🌱 I'm always learning and applying best practices in software development.
 - 💡 I enjoy solving complex problems and optimizing application performance.
